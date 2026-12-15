@@ -1,3 +1,5 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:142c48,100:2563eb&height=200&section=header&text=Anjana%20Muthunayake&fontSize=38&fontColor=ffffff&desc=DevOps%20%7C%20Cloud%20%7C%20Automation&descSize=18&descAlignY=65)
+
 # Hi, I'm Anjana Muthunayake 👋
 
 ### DevOps | Cloud Computing | Infrastructure as Code
