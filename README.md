@@ -31,6 +31,10 @@ I'm passionate about cloud infrastructure, automation, and DevOps education. I e
 ### Databases & Web Servers
 [![Tools](https://skillicons.dev/icons?i=mysql,nginx)](https://skillicons.dev)
 
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjana-muthunayake/)
+
 
 <!--
 **ANJANA-MM/ANJANA-MM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
