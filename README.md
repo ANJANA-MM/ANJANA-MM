@@ -1,58 +1,32 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:142c48,100:2563eb&height=200&section=header&text=Anjana%20Muthunayake&fontSize=38&fontColor=ffffff&desc=DevOps%20%7C%20Cloud%20%7C%20Automation&descSize=18&descAlignY=65)
+<div align="center">
 
-# Hi, I'm Anjana Muthunayake 👋
+<img src="assets/banner.svg" width="100%" alt="Anjana Muthunayake — Build, Automate, Educate" />
 
-### DevOps | Cloud Computing | Infrastructure as Code
+**DevOps Practitioner | Mentor | Lifelong Learner**
 
-I'm passionate about cloud infrastructure, automation, and DevOps education. I enjoy building practical projects, exploring new technologies, and helping beginners develop their technical skills.
+</div>
 
-- AWS Community Builder – Dev Tools
-- CCNA Certified
-- DevOps Mentor
-- Currently exploring Terraform and Agentic AI
+<img src="assets/terminal.svg" width="100%" alt="About Anjana: DevOps Mentor and AWS Community Builder. Interests: Terraform, Cloud, Automation and Agentic AI. Mission: Making complex technology easier to learn." />
 
-## Technologies & Tools
+<h2 align="center">Tools I Build With</h2>
 
-### Cloud Platforms
-[![Cloud](https://skillicons.dev/icons?i=aws,azure)](https://skillicons.dev)
+<img src="assets/tools.svg" width="100%" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Linux, Bash, Git, GitHub, MySQL and CI/CD" />
 
-### Infrastructure & Automation
-[![IaC](https://skillicons.dev/icons?i=terraform,ansible)](https://skillicons.dev)
+---
 
-### Containers & Orchestration
-[![Containers](https://skillicons.dev/icons?i=docker,kubernetes)](https://skillicons.dev)
+<h2 align="center">Beyond the Code</h2>
 
-### Operating Systems & Scripting
-[![Linux](https://skillicons.dev/icons?i=linux,ubuntu,bash)](https://skillicons.dev)
+<img src="assets/achievements.svg" width="100%" alt="AWS Community Builder, DevOps Mentor, CCNA Certified" />
 
-### Version Control & CI/CD
-[![DevOps](https://skillicons.dev/icons?i=git,github,githubactions)](https://skillicons.dev)
+---
 
-### Databases & Web Servers
-[![Tools](https://skillicons.dev/icons?i=mysql,nginx)](https://skillicons.dev)
+<h2 align="center">Where I Share My Knowledge</h2>
 
-## GitHub Activity
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ANJANA-MM&show_icons=true&theme=transparent&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](YOUR_MEDIUM_URL)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](YOUR_YOUTUBE_URL)
+[![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](YOUR_WEBSITE_URL)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ANJANA-MM&theme=transparent&hide_border=true)
-
-## Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjana-muthunayake/)
-
-
-<!--
-**ANJANA-MM/ANJANA-MM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
