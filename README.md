@@ -2,7 +2,7 @@
 
 <img src="banner.svg" width="100%" alt="Anjana Muthunayake — Build, Automate, Educate" />
 
-**DevOps Practitioner | Mentor | Lifelong Learner**
+**DevOps Engineer | Educator | Community Builder**
 
 </div>
 
