@@ -2,7 +2,9 @@
 
 <img src="banner.svg" width="100%" alt="Anjana Muthunayake — Build, Automate, Educate" />
 
-**DevOps Engineer | Educator | Community Builder**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=650&lines=DevOps+Engineer;Continuous+Learner;AWS+Community+Builder;Building+and+Automating+Cloud+Infrastructure" alt="Typing animation" />
+</p>
 
 </div>
 
